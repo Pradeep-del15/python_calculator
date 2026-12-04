@@ -1,12 +1,6 @@
 """
 Project 01: Interactive Calculator & Unit Converter
-Requirements: Python 3.10+, standard library only.
 
-Run:
-    python calculator.py
-
-Currency rates below are sample rates, not live market rates.
-Update CURRENCY_RATES when you need current exchange rates.
 """
 
 import math
